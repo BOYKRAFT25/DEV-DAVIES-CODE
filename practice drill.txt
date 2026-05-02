@@ -1,0 +1,165 @@
+
+# PRACTICE DRILLS
+
+## Question 1 — Positive or Negative
+
+Write pseudocode for a program that:
+
+1. Reads an integer from the user
+2. Prints:
+
+* `"Positive"` if the number is greater than 0
+* `"Negative"` if the number is less than 0
+* `"Zero"` if the number equals 0
+
+	ANSWER
+
+PSEUDOCODE
+
+START
+
+INPUT number
+    IF number > 0 THEN
+       PRINT "The number is greater than 0"
+    ELSE IF number < 0 THEN
+         PRINT  "The number is less than 0"
+    ELSE
+        PRINT "Number is zero"
+    END IF
+
+END
+
+
+PYTHON
+
+number = int(input("Enter an integer: "))
+if number > 3:
+    print("The number is greater than 3")
+if number < 3:
+    print("The number is less than 3")
+else:
+    print("The number is equal to 0")
+
+
+
+## Question 2 — Divisible by 5
+
+Write pseudocode that:
+
+1. Reads an integer
+2. Checks if the number is **divisible by 5**
+3. Prints the result.
+
+
+ANSWER
+
+PSEUDOCODE
+
+START
+
+INPUT number
+
+IF number MOD 2 >= 0 THEN
+    PRINT "The number is greater than 0"
+ELSE
+    PRINT  "The number is less than 0"
+END IF
+
+END
+
+
+PYTHON
+
+number = int(input("Enter an integer: "))
+if number > 3:
+    print("The number is greater than 3")
+else:
+    print("The number is less than 3")
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Question 3 — Largest of Two Numbers
+
+Write pseudocode that:
+
+1. Reads **two integers**
+2. Prints which number is **larger**
+3. If they are equal, print `"Numbers are equal"`.
+
+## Question 4 — Counting Loop
+
+Write pseudocode that:
+
+1. Prints numbers **1 to 10** using a loop.
+
+
+## Question 5 — Even Numbers Between 1–20
+
+Write pseudocode that:
+
+1. Loops from **1 to 20**
+2. Prints only **even numbers**.
+
+
+## Question 6 — Sum Calculator (Mini Algorithm)
+
+Write pseudocode that:
+
+1. Asks the user to enter **5 numbers**
+2. Adds all the numbers
+3. Prints the **total sum**.
+
+
+
+
+START
+INPUT number
+
+END
+
+
+
+
+
+
+
+
+TASK10/03/2026
+
+CONCEPT: PALINDROMES: SEQUENCE OF CHARACTERS THAT READS THE SAME AS FORWARD.
+EACH ARRAY ARE 5 DIGIT BASED INTEGER: 12321, 55555, 45554
+THEY ARE PALINDROME
+IF NUMBER NOT 5 DIGIT LONG, DISPLAY ERROR MESSAGE
+USERS ENTERS A NEW VALUE
+
+PSEUDOCODE
+
+START
+
+SET numbers = input("Enter a number: ")
+
+reversed_numbers = ""
+
+for i in numbers:
+    reverse numbers equal to add numbers
+   
+if numbers equal to reversed_numbers:
+    print("Number is a palindrome")
+
+else:
+    print("Number is not a palindrome")
+end for
+end
+
+
+

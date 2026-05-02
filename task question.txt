@@ -1,0 +1,56 @@
+
+
+
+SOLUTION
+
+
+ Pseudocode 
+
+
+START
+
+INPUT name1
+INPUT earnings1
+
+IF earnings1 <= 30000 THEN
+    tax1 = earnings1 x 0.15
+ELSE
+    tax1 = earnings1 x 0.20
+END IF
+
+PRINT name1
+PRINT tax1
+
+
+INPUT name2
+INPUT earnings2
+
+IF earnings2 <= 30000 THEN
+    tax2 = earnings2 x 0.15
+ELSE
+    tax2 = earnings2 x 0.20
+END IF
+
+PRINT name2
+PRINT tax2
+
+
+INPUT name3
+INPUT earnings3
+
+IF earnings3 <= 30000 THEN
+    tax3 = earnings3 x 0.15
+ELSE
+    tax3 = earnings3 x 0.20
+END IF
+PRINT name3
+PRINT tax3
+END
+
+
+ 
+
+
+
+
+

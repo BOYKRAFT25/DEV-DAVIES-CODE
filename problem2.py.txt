@@ -1,0 +1,11 @@
+problem2.py
+
+
+
+word1 = 5
+word2 = 7
+
+total = word1 + word2
+
+print(total)
+

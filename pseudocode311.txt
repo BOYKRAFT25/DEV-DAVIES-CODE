@@ -1,0 +1,148 @@
+pseudocode
+
+START
+
+DECLARE INTEGER mainChoice
+DECLARE INTEGER subChoice
+
+PRINT "PHONE MENU"
+PRINT "1. Phone book"
+PRINT "2. Messages"
+PRINT "3. Chat"
+PRINT "4. Call register"
+PRINT "5. Tones"
+PRINT "6. Settings"
+PRINT "7. Call divert"
+PRINT "8. Games"
+PRINT "9. Calculator"
+PRINT "10. Reminders"
+PRINT "11. Clock"
+PRINT "12. Profiles"
+PRINT "13. SIM services"
+
+INPUT mainChoice
+
+SWITCH mainChoice
+
+CASE 1:
+    PRINT "PHONE BOOK MENU"
+    PRINT "1. Search"
+    PRINT "2. Service numbers"
+    PRINT "3. Add name"
+    PRINT "4. Erase"
+    PRINT "5. Edit"
+    PRINT "6. Assign tone"
+    PRINT "7. Send b-card"
+    PRINT "8. Options"
+    PRINT "9. Speed dials"
+    PRINT "10. Voice tags"
+
+    INPUT subChoice
+
+    SWITCH subChoice
+        CASE 1:
+            PRINT "Searching phonebook..."
+        CASE 2:
+            PRINT "Opening service numbers..."
+        CASE 3:
+            PRINT "Adding new contact..."
+        CASE 4:
+            PRINT "Erasing contact..."
+        CASE 5:
+            PRINT "Editing contact..."
+        CASE 6:
+            PRINT "Assigning tone..."
+        CASE 7:
+            PRINT "Sending business card..."
+        CASE 8:
+            PRINT "Opening options..."
+        CASE 9:
+            PRINT "Opening speed dials..."
+        CASE 10:
+            PRINT "Opening voice tags..."
+        DEFAULT:
+            PRINT "Invalid phonebook option"
+    END SWITCH
+
+BREAK
+
+CASE 2:
+    PRINT "MESSAGES MENU"
+    PRINT "1. Write message"
+    PRINT "2. Inbox"
+    PRINT "3. Outbox"
+    PRINT "4. Picture messages"
+    PRINT "5. Templates"
+    PRINT "6. Smileys"
+    PRINT "7. Message settings"
+
+    INPUT subChoice
+
+    SWITCH subChoice
+        CASE 1:
+            PRINT "Writing message..."
+        CASE 2:
+            PRINT "Opening inbox..."
+        CASE 3:
+            PRINT "Opening outbox..."
+        CASE 4:
+            PRINT "Opening picture messages..."
+        CASE 5:
+            PRINT "Opening templates..."
+        CASE 6:
+            PRINT "Opening smileys..."
+        CASE 7:
+            PRINT "Opening message settings..."
+        DEFAULT:
+            PRINT "Invalid messages option"
+    END SWITCH
+
+BREAK
+
+CASE 3:
+    PRINT "Opening Chat..."
+
+CASE 4:
+    PRINT "CALL REGISTER MENU"
+    PRINT "1. Missed calls"
+    PRINT "2. Received calls"
+    PRINT "3. Dialled numbers"
+    PRINT "4. Erase recent call lists"
+    PRINT "5. Show call duration"
+    PRINT "6. Show call costs"
+    PRINT "7. Call cost settings"
+    PRINT "8. Prepaid credit"
+
+CASE 5:
+    PRINT "TONES MENU"
+
+CASE 6:
+    PRINT "SETTINGS MENU"
+
+CASE 7:
+    PRINT "Opening call divert"
+
+CASE 8:
+    PRINT "Opening games"
+
+CASE 9:
+    PRINT "Opening calculator"
+
+CASE 10:
+    PRINT "Opening reminders"
+
+CASE 11:
+    PRINT "CLOCK MENU"
+
+CASE 12:
+    PRINT "Opening profiles"
+
+CASE 13:
+    PRINT "Opening SIM services"
+
+DEFAULT:
+    PRINT "Invalid main menu choice"
+
+END SWITCH
+
+END

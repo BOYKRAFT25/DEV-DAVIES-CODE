@@ -1,0 +1,66 @@
+my pseudocode dictionary collective
+
+DATATYPE DICTIOINARY COLLECTIVE
+
+
+PSEUDOCODE
+
+
+START
+
+INPUT name
+
+PRINT "Welcome", name
+
+END
+
+
+name = input("Enter your name: ")
+
+print("Welcome", name)
+
+
+START
+
+SET name = "Emmanuel"
+SET age = 19
+
+PRINT name
+PRINT age
+
+END
+
+PYTHON
+
+name = "Emmanuel"
+age = 19
+
+print(name)
+print(age)
+
+
+
+ADDING
+
+PSEUDOCODE
+
+START
+
+INPUT number1
+INPUT number2
+
+SET sum = number1 + number2
+
+PRINT sum
+
+END
+
+
+CODE
+
+number1 = int(input("Enter first number: "))
+number2 = int(input("Enter second number: "))
+
+sum = number1 + number2
+
+print("Sum =", sum)

@@ -1,0 +1,15 @@
+problem.py
+
+def check_status(a: int, b: int, flag: bool) -> bool:
+    if (a >= 0) ^ (b >= 0): 
+        return not flag
+    if a < 0 and b < 0:
+        return flag
+    return False
+
+def check_status(a: int, b: int, flag: bool) -> bool:
+    if (a >= 0) ^ (b >= 0): 
+        return not flag
+    if a < 0 and b < 0:
+        return flag
+    return False

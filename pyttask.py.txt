@@ -1,0 +1,37 @@
+pythontask.py
+
+Citizen 1
+name1 = input("Enter name of citizen 1:")
+earnings1 = float(input("Enter earnings:"))
+
+if earnings1 <= 30000:
+    tax1 = earnings1 * 0.15
+else:
+    tax1 = earnings1 * 0.20
+
+print(name1, "tax:", tax1)
+
+
+Citizen 2
+name2 = input("Enter name of citizen 2:")
+earnings2 = float(input("Enter earnings:"))
+
+if earnings2 <= 30000:
+    tax2 = earnings2 * 0.15
+else:
+    tax2 = earnings2 * 0.20
+
+print(name2, "tax:", tax2)
+
+
+ Citizen 3
+name3 = input("Enter name of citizen 3:")
+earnings3 = float(input("Enter earnings:"))
+
+if earnings3 <= 30000:
+    tax3 = earnings3 * 0.15
+else
+    tax3 = earnings3 * 0.20
+
+print(name3,tax:,tax3)
+

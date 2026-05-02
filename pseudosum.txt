@@ -1,0 +1,14 @@
+write a script to prompt auser to enter a number. calculate the sum of the number entered by that user: 
+1+2+3+4+5+6+7+8+9+10
+
+
+PSEUDOCODE
+
+ START
+
+ for number = int(input("Enter a number: "))
+ total = num * (num + 1) // 2
+ print(""The sum from 1 to", num, "is:", total)
+
+
+
